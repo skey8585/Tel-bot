@@ -7,7 +7,7 @@ const multer = require('multer');
 const bodyParser = require('body-parser')
 const axios = require("axios");
 
-const token = '8214074727:AAE1wKNKRjGGi644REAyKPeyf-AJfAE4sro'
+const token = 'bot_token'
 const id = '7288187969'
 const address = 'https://www.google.com'
 
